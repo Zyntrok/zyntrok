@@ -28,12 +28,10 @@
 |---|---|
 | [Decentralized Open Source Computer/Smartphone DeGoogle](https://github.com/Zyntrok/Decentralized-Open-source-Computer-SmartPhone-DeGoogle-) | Projeto sobre privacidade e independência de serviços proprietários |
 
-## 📊 Estatísticas do GitHub
+## 📊 GitHub
 
-<p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Zyntrok&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" alt="Estatísticas do GitHub" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Zyntrok&layout=compact&theme=tokyonight" alt="Linguagens mais utilizadas" />
-</p>
+[![Seguidores](https://img.shields.io/github/followers/Zyntrok?label=Seguidores&style=for-the-badge&color=00cfd1)](https://github.com/Zyntrok?tab=followers)
+[![Repositórios públicos](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FZyntrok&query=%24.public_repos&label=Reposit%C3%B3rios%20p%C3%BAblicos&style=for-the-badge&color=00cfd1)](https://github.com/Zyntrok?tab=repositories)
 
 ## 📫 Contato
 
@@ -44,5 +42,5 @@
 [![E-mail](https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Pedroneveslcontato@gmail.com)
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Zyntrok&color=00ffff&style=flat-square" alt="Contador de visitas" />
+  <img src="https://img.shields.io/badge/Visualiza%C3%A7%C3%B5es_do_perfil-132-00cfd1?style=flat-square" alt="Visualizações do perfil: 132" />
 </p>
