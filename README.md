@@ -38,6 +38,10 @@
 ## 📫 Contato
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sozk3)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/pedronevesl_)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pedroneveslr/)
+[![Guns.lol](https://img.shields.io/badge/Guns.lol-000000?style=for-the-badge&logo=linktree&logoColor=white)](https://guns.lol/pedroneves)
+[![E-mail](https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Pedroneveslcontato@gmail.com)
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Sozk3&color=00ffff&style=flat-square" alt="Contador de visitas" />
