@@ -26,23 +26,23 @@
 
 | Projeto | Descrição |
 |---|---|
-| [Decentralized Open Source Computer/Smartphone DeGoogle](https://github.com/Sozk3/Decentralized-Open-source-Computer-SmartPhone-DeGoogle-) | Projeto sobre privacidade e independência de serviços proprietários |
+| [Decentralized Open Source Computer/Smartphone DeGoogle](https://github.com/Zyntrok/Decentralized-Open-source-Computer-SmartPhone-DeGoogle-) | Projeto sobre privacidade e independência de serviços proprietários |
 
 ## 📊 Estatísticas do GitHub
 
 <p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Sozk3&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" alt="Estatísticas do GitHub" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sozk3&layout=compact&theme=tokyonight" alt="Linguagens mais utilizadas" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Zyntrok&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" alt="Estatísticas do GitHub" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Zyntrok&layout=compact&theme=tokyonight" alt="Linguagens mais utilizadas" />
 </p>
 
 ## 📫 Contato
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sozk3)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Zyntrok)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/pedronevesl_)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pedroneveslr/)
 [![Guns.lol](https://img.shields.io/badge/Guns.lol-000000?style=for-the-badge&logo=linktree&logoColor=white)](https://guns.lol/pedroneves)
 [![E-mail](https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Pedroneveslcontato@gmail.com)
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Sozk3&color=00ffff&style=flat-square" alt="Contador de visitas" />
+  <img src="https://komarev.com/ghpvc/?username=Zyntrok&color=00ffff&style=flat-square" alt="Contador de visitas" />
 </p>
