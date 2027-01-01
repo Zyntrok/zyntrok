@@ -42,5 +42,5 @@
 [![E-mail](https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Pedroneveslcontato@gmail.com)
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Visualiza%C3%A7%C3%B5es_do_perfil-132-00cfd1?style=flat-square" alt="Visualizações do perfil: 132" />
+  <img src="https://komarev.com/ghpvc/?username=Zyntrok&label=Visualiza%C3%A7%C3%B5es%20do%20perfil&color=00cfd1&style=flat-square" alt="Contador dinâmico de visualizações do perfil" />
 </p>
