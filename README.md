@@ -9,7 +9,7 @@
 - 🌱 Estudante de Agronomia pela **UNOPAR Anhanguera**
 - 💻 Estudando desenvolvimento web
 - 🐧 Utilizando Linux
-- 🔓 Interessado em privacidade, descentralização e desgoogling
+- 🔓 Entusiasta de código aberto, privacidade, descentralização e desgoogling
 - 📍 Brasil
 
 ## 🛠️ Tecnologias
